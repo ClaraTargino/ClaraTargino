@@ -1,16 +1,22 @@
-## Hi there 👋
+## Olá, sou Clara Targino!!
 
-<!--
-**ClaraTargino/ClaraTargino** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Sou estudante de Ciência da Computação, apaixonada por tecnologia e engenharia da computação
 
-Here are some ideas to get you started:
+Tenho grande interesse em desenvolvimento back-end, arquitetura de sistemas e na integração entre software e hardware.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+##Atualmente:
+
+- Desenvolvo uma Iniciação Científica com foco em sistema web para correção automática de código
+- Aprofundo meus estudos em back-end (principalmente Java)
+- Participo de projetos acadêmicos construindo soluções completas (back e front-end)
+
+##🛠️ Principais interesses
+- Desenvolvimento Back-end
+- Arquitetura de Sistemas
+- Programação orientada a objetos
+- Estruturas de dados e fundamentos
+- Sistemas Embarcados
+
+##💡 Tecnologias que já utilizei
+
+Java • Python • C/C++ • HTML • CSS • JavaScript • Git/GitHub
